@@ -14,8 +14,8 @@ HTB-Helper is designed to assist cybersecurity enthusiasts and professionals in 
 
 ### Getting Started
 
-1. **Installation**: Follow our [Installation Guide](https://github.com/cywf/htb-helper/) to get HTB-Helper up and running.
-2. **Usage**: Dive into the [User Manual](https://github.com/cywf/htb-helper/) to understand how to make the most of HTB-Helper.
-3. **Troubleshooting**: Facing issues? Our [Troubleshooting Page](https://github.com/cywf/htb-helper/) has got you covered.
+1. **Installation**: Follow our [Installation Guide](https://github.com/cywf/htb-helper/wiki/Installation-Guide) to get HTB-Helper up and running.
+2. **Usage**: Dive into the [User Manual](https://github.com/cywf/htb-helper/wiki/User-Manual) to understand how to make the most of HTB-Helper.
+3. **Troubleshooting**: Facing issues? Our [Troubleshooting Page](https://github.com/cywf/htb-helper/wiki/Troubleshooting-Guide) has got you covered.
 
 Thank you for choosing HTB-Helper. Happy hacking!
