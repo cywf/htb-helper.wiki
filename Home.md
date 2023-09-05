@@ -14,8 +14,8 @@ HTB-Helper is designed to assist cybersecurity enthusiasts and professionals in 
 
 ### Getting Started
 
-1. **Installation**: Follow our [Installation Guide](https://chat.openai.com/#) to get HTB-Helper up and running.
-2. **Usage**: Dive into the [User Manual](https://chat.openai.com/#) to understand how to make the most of HTB-Helper.
-3. **Troubleshooting**: Facing issues? Our [Troubleshooting Page](https://chat.openai.com/#) has got you covered.
+1. **Installation**: Follow our [Installation Guide]() to get HTB-Helper up and running.
+2. **Usage**: Dive into the [User Manual]() to understand how to make the most of HTB-Helper.
+3. **Troubleshooting**: Facing issues? Our [Troubleshooting Page]() has got you covered.
 
 Thank you for choosing HTB-Helper. Happy hacking!
